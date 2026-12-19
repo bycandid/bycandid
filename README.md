@@ -8,17 +8,17 @@ Hi, I'm bycandid. I build end-to-end software and agent-driven workflows for rea
 
 Most of what I ship puts plain code in charge of state, billing, and APIs, and brings in LLM agents where judgment helps. When a workflow needs multiple steps, I set up custom harnesses using ICM, MCP servers, and local evals so the context stays small and a person can inspect every step.
 
-## Selected systems
+## Curated systems
 
 Most of these live in private repos or run directly for clients.
 
 | System | Outcome | Stack |
 | --- | --- | --- |
-| e-Factura Shield | Catches invalid tax IDs at checkout before fines hit, and retries failed invoice syncs without losing orders | Python, FastAPI, Playwright, SQLite, Cloudflare |
-| Kairoa | Scores video ads and pricing offers on local hardware before spending media budget | Python, SQLite, SSE, TRIBE v2 |
-| Clipatronic | Turns raw recordings into edited, published short-form clips on a self-hosted Linux box | Python, FFmpeg, VAAPI, systemd |
-| AutoCAD MCP | Lets coding agents draft and inspect CAD drawings through MCP and AutoLISP | Python, MCP, AutoLISP, ezdxf |
-| Client web & infra | Ships production sites with low-cost email routing, self-hosted newsletters, and privacy-first analytics | Next.js, TypeScript, Brevo, Cloudflare |
+| Tax & e-invoicing guard | Catches invalid tax IDs at checkout before fines hit, and retries failed invoice syncs without losing orders | Python, FastAPI, Playwright, SQLite, Cloudflare |
+| Local ad & offer simulator | Scores video ads and pricing offers on local hardware before spending media budget | Python, SQLite, SSE |
+| Short-form video pipeline | Turns raw recordings into edited, published short-form clips on a self-hosted Linux box | Python, FFmpeg, VAAPI, systemd |
+| CAD drafting bridge | Lets coding agents draft and inspect CAD drawings through MCP and AutoLISP | Python, MCP, AutoLISP, ezdxf |
+| Client web & self-hosted infra | Ships production sites with low-cost email routing, self-hosted newsletters, and privacy-first analytics | Next.js, TypeScript, Brevo, Cloudflare |
 
 ## Stack
 
