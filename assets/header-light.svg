@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img" aria-label="bycandid - Business Systems &amp; Automation Engineer">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="131" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Subtle 4x4 dot grid (top right) -->
+  <g fill="#d0d7de" opacity="0.85">
+    <circle cx="820" cy="24" r="1.5"/>
+    <circle cx="836" cy="24" r="1.5"/>
+    <circle cx="852" cy="24" r="1.5"/>
+    <circle cx="868" cy="24" r="1.5"/>
+    <circle cx="820" cy="40" r="1.5"/>
+    <circle cx="836" cy="40" r="1.5"/>
+    <circle cx="852" cy="40" r="1.5"/>
+    <circle cx="868" cy="40" r="1.5"/>
+    <circle cx="820" cy="56" r="1.5"/>
+    <circle cx="836" cy="56" r="1.5"/>
+    <circle cx="852" cy="56" r="1.5"/>
+    <circle cx="868" cy="56" r="1.5"/>
+    <circle cx="820" cy="72" r="1.5"/>
+    <circle cx="836" cy="72" r="1.5"/>
+    <circle cx="852" cy="72" r="1.5"/>
+    <circle cx="868" cy="72" r="1.5"/>
+  </g>
+
+  <!-- Subtle left accent bar -->
+  <rect x="28" y="34" width="3" height="64" rx="1.5" fill="#0969da" opacity="0.9"/>
+
+  <!-- Text content -->
+  <text x="44" y="57" class="sans" font-size="28" font-weight="700" fill="#1f2328" letter-spacing="-0.4">bycandid</text>
+  <text x="44" y="79" class="sans" font-size="14" font-weight="400" fill="#59636e">Business Systems &amp; Automation Engineer</text>
+  <text x="44" y="100" class="mono" font-size="12" fill="#0969da">E2E Systems  &#183;  Agent Harnesses  &#183;  Self-Hosted Infra</text>
+
+  <!-- Status pill -->
+  <g transform="translate(632, 82)">
+    <rect x="0" y="0" width="238" height="28" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="15" cy="14" r="3.5" fill="#1a7f37"/>
+    <text x="26" y="18" class="sans" font-size="12" font-weight="500" fill="#1f2328">Open for B2B systems &amp; FDE work</text>
+  </g>
+</svg>
