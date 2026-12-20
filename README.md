@@ -29,9 +29,8 @@ Most of these live in private repos or run directly for clients.
 | Agents & Harnesses | `MCP` · `ICM (Interpretable Context Methodology)` · `Custom Agent Harnesses` · `Ollama / Local LLMs` · `Playwright` |
 | Tinkering | ![Tinkering](https://skillicons.dev/icons?i=autocad,blender,lua,rust,pytorch&perline=5) |
 
-## Activity
 
-Updated daily through GitHub Actions. Includes aggregated activity from private repos without exposing their names.
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
