@@ -29,11 +29,3 @@ Most of these live in private repos or run directly for clients.
 | Agents & Harnesses | `MCP` · `ICM (Interpretable Context Methodology)` · `Custom Agent Harnesses` · `Ollama / Local LLMs` · `Playwright` |
 | Tinkering | ![Tinkering](https://skillicons.dev/icons?i=autocad,blender,lua,rust,pytorch&perline=5) |
 
-
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg">
-  <img alt="GitHub activity metrics" src="./assets/metrics-dark.svg" width="100%">
-</picture>
