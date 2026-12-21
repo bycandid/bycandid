@@ -220,7 +220,7 @@ def compute_stats(viewer: dict) -> dict:
 
 def render_svg(stats: dict, theme_name: str) -> str:
     t = THEMES[theme_name]
-    width, height = 900, 302
+    width, height = 900, 286
     pad_x = 24
     inner_w = width - 2 * pad_x  # 852
 
@@ -381,12 +381,6 @@ def render_svg(stats: dict, theme_name: str) -> str:
                 f'fill="{fill}"{stroke_attr}/>'
             )
 
-    # Footer note inside card (never reveals private repo names)
-    footer = f'Updated {stats["updated_date"]} UTC  &#183;  private repos aggregated'
-    lines.append(
-        f'  <text x="{width - pad_x}" y="290" class="mono" font-size="10" '
-        f'text-anchor="end" fill="{t["muted"]}">{footer}</text>'
-    )
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
